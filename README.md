@@ -1,138 +1,124 @@
 <div align="center">
 
-# Hey, I'm Antarip Acharya 👋
+# Antarip Acharya
 
-### IT Undergraduate · Developer · Problem Solver · Poetry Enthusiast
+### B.Tech Information Technology Student | Software Developer | AI & Cybersecurity Enthusiast
 
-📍 India · 🎂 6 August 2003
+Building practical applications, learning core computer science, and improving software quality through testing, secure engineering, and continuous iteration.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/antarip-acharya-a052a23b4/)
-
-*I like building things, understanding how they work, learning from mistakes, and finding words for the things that code can't express.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-gigantic009-181717?style=for-the-badge&logo=github)](https://github.com/gigantic009)
-[![Profile views](https://komarev.com/ghpvc/?username=gigantic009&style=for-the-badge&color=16865b)](https://github.com/gigantic009)
+[![GitHub](https://img.shields.io/badge/GitHub-@gigantic009-181717?style=for-the-badge&logo=github)](https://github.com/gigantic009)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/antarip-acharya-a052a23b4/)
+[![Profile views](https://komarev.com/ghpvc/?username=gigantic009&style=for-the-badge&color=blue)](https://github.com/gigantic009)
 
 </div>
 
 ---
 
-## 👨‍💻 A little about me
+## About
 
-I'm a B.Tech Information Technology student at **Haldia Institute of Technology, India**, who enjoys learning, creating, experimenting and figuring things out independently. Born on **6 August 2003**.
+I'm a **B.Tech Information Technology student at Haldia Institute of Technology** interested in software development, backend engineering, AI-powered tools, and cybersecurity.
 
-I spend a lot of time around code, but I promise I have interests that don't require a compiler. (Poetry is one of them. Debugging my own thoughts is arguably the harder one.)
+I enjoy taking projects from idea to implementation—designing features, working with APIs and databases, debugging edge cases, writing tests, and improving reliability. I'm building my foundations in computer science while developing projects that demonstrate practical engineering skills.
 
-Technology is a big part of what I do, but it isn't the only thing that interests me. I enjoy problem-solving, exploring ideas, writing poetry, putting feelings into words, and reflecting on people, experiences and the little things that make life interesting.
+- 🎓 B.Tech in Information Technology — Haldia Institute of Technology
+- 💻 Languages: Java, Python, JavaScript
+- 🧩 Core interests: DSA, backend development, APIs, databases, AI applications, application security
+- 🛠️ Tools & frameworks: Git, GitHub, FastAPI, Flask, Node.js, Express, SQLite
+- 🔐 Learning secure software development, automated testing, and vulnerability prevention
+- 🌱 Focused on becoming a stronger software engineer through consistent practice and project building
 
-- 🎓 Pursuing **B.Tech in Information Technology**
-- ☕ Learning **Java, Data Structures & Algorithms** and the art of solving problems independently
-- 🛠️ Building applications, experimenting with ideas and learning through implementation
-- 📚 Creating and improving a structured **DSA in Java** learning resource
-- 🤖 Exploring **AI, automation, OCR, cloud technologies and tool-based systems**
-- ✍️ Interested in **poetry, creative writing and thoughtful expression**
-- 🔍 Curious about how things work—from software and computer systems to ideas beyond technology
-
-I don't expect to know everything. I enjoy the process of figuring things out: making mistakes, debugging, asking questions, trying again and gradually getting better.
-
-## 🚀 Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧾 [SmartReceipt AI](https://github.com/gigantic009/SmartReceipt-AI)
+### 🛡️ [GODMAN](https://github.com/gigantic009/GODMAN)
 
-<sub>🚀 [Live API on Railway](https://smartreceipt-ai-production.up.railway.app) · [Health check](https://smartreceipt-ai-production.up.railway.app/health)</sub>
+A modular Windows AI assistant with controlled local tools and security-focused utilities.
 
-An OCR-based receipt processing API that extracts, normalizes and validates receipt data.
+- Explicit tool permissions and workspace-scoped operations
+- Local diagnostics and security utilities
+- SQLite memory and audit logging
+- Modular Python architecture
 
-- Image validation and preprocessing with OpenCV
-- OCR using Tesseract
-- Receipt field extraction and normalization
-- Financial validation and confidence metadata
-- Human-review flags for uncertain results
-
-**Stack:** Python · FastAPI · OpenCV · Tesseract · SQLite
+**Tech:** Python · AI APIs · SQLite
 
 </td>
 <td width="50%" valign="top">
 
-### 💸 [PocketTrack](https://github.com/gigantic009/pockettrack-expense-tracker)
+### 🧾 [SmartReceipt AI](https://github.com/gigantic009/SmartReceipt-AI)
 
-<sub>🚀 [Live on Railway](https://pockettrack-production.up.railway.app)</sub>
+An OCR-powered API for processing receipt images and extracting structured data.
 
-A multi-user personal finance application for tracking transactions and understanding cash flow.
+- Image validation and preprocessing
+- OCR and receipt field extraction
+- Normalization and financial checks
+- Confidence metadata and human-review flags
 
-- Account registration and authentication
-- User-scoped financial records
-- Monthly summaries and category insights
-- Responsive dashboard
-- Automated checks and database backup functionality
+**Tech:** Python · FastAPI · OpenCV · Tesseract
 
-**Stack:** Node.js · Express · SQLite · JavaScript · HTML · CSS
+[Live API](https://smartreceipt-ai-production.up.railway.app) · [Health check](https://smartreceipt-ai-production.up.railway.app/health)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ [GODMAN](https://github.com/gigantic009/GODMAN)
+### 💸 [PocketTrack Expense Tracker](https://github.com/gigantic009/pockettrack-expense-tracker)
 
-A modular Windows personal AI assistant combining model-driven conversations with a deliberately constrained local tool system.
+A multi-user personal finance app to record transactions and review spending.
 
-- Tool registry with explicit permissions
-- Workspace-scoped file operations
-- Read-only system diagnostics and security utilities
-- SQLite memory and audit logs
-- Optional local voice input/output
+- Authentication and user-scoped records
+- Monthly summaries and category insights
+- Responsive dashboard and database-backed workflows
 
-**Stack:** Python · AI APIs · SQLite · Tool calling
+**Tech:** Node.js · Express · SQLite · JavaScript
+
+[Live app](https://pockettrack-production.up.railway.app)
 
 </td>
 <td width="50%" valign="top">
 
 ### ☕ [DSA in Java](https://github.com/gigantic009/dsa-in-java)
 
-A structured, beginner-friendly learning repository for studying DSA in Java, from programming foundations to interview practice.
+A structured learning repository covering Java foundations, data structures, algorithms, and interview practice.
 
 - Topic-based learning progression
-- Explanations and coding practice
-- Problem-solving and revision guides
-- Checkpoints and interview-oriented exercises
-- Ongoing code quality and consistency reviews
+- Practice problems and explanations
+- Beginner-friendly code and revision material
 
-**Stack:** Java
+**Tech:** Java
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🎓 [Student Registration & Management System](https://github.com/gigantic009/student-registration-management-system)
+### 🎓 [Student Registration System](https://github.com/gigantic009/student-registration-management-system)
 
-<sub>🚀 [Live on Render](https://student-registration-management-system-werr.onrender.com)</sub>
-
-A web-based student registration and record-management application.
+A web application for managing student registration and records.
 
 - Student registration and directory
-- Search, edit and delete student records
-- Flask application with SQLite database
+- Search, update, and delete workflows
+- Flask application backed by SQLite
 
-**Stack:** Python · Flask · SQLite · HTML · CSS
+**Tech:** Python · Flask · SQLite · HTML · CSS
+
+[Live app](https://student-registration-management-system-werr.onrender.com)
 
 </td>
 <td width="50%" valign="top">
 
-### 📚 Portfolio
+### 📂 [Explore all repositories](https://github.com/gigantic009?tab=repositories)
 
-Explore my [GitHub repositories](https://github.com/gigantic009?tab=repositories) and deployed projects.
+More practice projects, experiments, and ongoing development work.
 
 </td>
 </tr>
 </table>
 
-## 🧰 Technologies I'm exploring and using
+## Tech Stack
 
 <div align="center">
 
@@ -142,46 +128,38 @@ Explore my [GitHub repositories](https://github.com/gigantic009?tab=repositories
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
 
-## 🔭 What I'm focused on right now
+## Current Learning & Goals
 
-- **Java & DSA:** Recursion, algorithms, patterns and independent problem-solving practice
-- **Repository engineering:** Improving the organization, explanations, formatting, tests and reliability of my Java learning project
-- **Application development:** Building and refining backend functionality, APIs and database-backed applications
-- **Software quality:** Compilation, edge-case testing, code review and CI troubleshooting
-- **AI & automation:** Exploring practical integrations and constrained, tool-based workflows
-- **Computer science:** Algorithms, DBMS, Operating Systems, Computer Networks and AI
+- Strengthen Java, Data Structures & Algorithms, and interview problem-solving
+- Build reliable backend services and well-designed REST APIs
+- Improve database design, testing, and maintainable code structure
+- Apply secure coding practices and automate repository security checks
+- Explore practical AI, automation, and defensive security projects
 
-## ✍️ Beyond code
+## What I Value
 
-I enjoy poetry and creative writing—especially writing that captures emotions, everyday moments, imperfect people, questions, thoughts and experiences. I think creativity and technical curiosity complement each other: one helps me build and reason, while the other helps me observe and express.
+- Readable, maintainable code
+- Learning by building and testing
+- Security and reliability from the start
+- Honest documentation and continuous improvement
+- Curiosity, consistency, and collaboration
 
-I also enjoy learning new things simply because I want to understand them, whether they're technical, practical or something entirely different.
-
-## 🌱 Things I believe in
-
-- Stay curious; never stop asking questions.
-- Understand before memorizing.
-- Build things, make mistakes and learn from them.
-- Write code that other people can understand.
-- Be honest about what works and what still needs work.
-- Keep growing, technically and personally.
-
-## 🤝 Connect & explore
+## Connect
 
 - **GitHub:** [@gigantic009](https://github.com/gigantic009)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/antarip-acharya-a052a23b4/)
-- **Repositories:** [Explore my projects](https://github.com/gigantic009?tab=repositories)
+- **LinkedIn:** [Antarip Acharya](https://www.linkedin.com/in/antarip-acharya-a052a23b4/)
+- **Projects:** [Browse my repositories](https://github.com/gigantic009?tab=repositories)
 
 <div align="center">
 
-*Still learning. Still building. Still writing. Still improving.*
+*Learning consistently. Building thoughtfully. Improving every day.*
 
 </div>
